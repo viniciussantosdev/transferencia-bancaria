@@ -1,9 +1,4 @@
 import java.util.Scanner;
-//Inicializar dados do cliente
-//Menu de opções
-//Visualização do saldo
-//Enviar valor
-//Receber valor
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
